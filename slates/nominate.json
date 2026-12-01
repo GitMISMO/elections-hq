@@ -4,9 +4,9 @@
       "cycle": "2027-domain",
       "type": "domain",
       "name": "2027 Business Domains",
-      "open": false,
+      "open": true,
       "closes": "2026-12-11",
-      "from": "2026-12-02",
+      "from": "2026-12-01",
       "until": "2026-12-11",
       "mode": "auto",
       "groups": [
@@ -221,5 +221,5 @@
       ]
     }
   ],
-  "at": "2026-12-01T19:05:53.097Z"
+  "at": "2026-12-01T21:38:44.197Z"
 }
