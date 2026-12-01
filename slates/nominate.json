@@ -4,11 +4,11 @@
       "cycle": "2027-domain",
       "type": "domain",
       "name": "2027 Business Domains",
-      "open": true,
+      "open": false,
       "closes": "2026-12-11",
       "from": "2026-12-02",
       "until": "2026-12-11",
-      "mode": "open",
+      "mode": "auto",
       "groups": [
         {
           "name": "Close and Fund",
@@ -221,5 +221,5 @@
       ]
     }
   ],
-  "at": "2026-12-01T19:05:33.741Z"
+  "at": "2026-12-01T19:05:53.097Z"
 }
