@@ -1,0 +1,500 @@
+{
+  "cycle": "2027-domain",
+  "type": "domain",
+  "year": 2027,
+  "name": "2027 Business Domains",
+  "announce": "2026-12-23",
+  "opens": "2026-12-14",
+  "mode": "auto",
+  "closes": "2026-12-18",
+  "groups": [
+    {
+      "name": "Close and Fund",
+      "seats": [
+        {
+          "id": "2027-domain__dom-close-and-fund__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": []
+        },
+        {
+          "id": "2027-domain__dom-close-and-fund__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng4qtqsx9o",
+              "name": "Pam Forrester",
+              "company": "First American",
+              "title": "SVP, Division Operations",
+              "statement": "I want to serve as co-chair of MISMO’s Closing and Funding Committee because my career in mortgage operations has shown me how clear, consistent standards can make closing more efficient and reliable for lenders, settlement partners, and borrowers. In a fast-changing environment, AI offers new ways to improve the borrower experience, while increasing the need for trusted standards; all of us across the industry have a responsibility to participate meaningfully in shaping that progress. Through my work in digital closing, eVault certification, automation, and industry governance, I bring a practical operational perspective to help the committee advance solutions that strengthen the mortgage industry."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-close-and-fund__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng4wih6vlg",
+              "name": "Marvin Stone",
+              "company": "Stewart",
+              "title": "SVP, Business Integration",
+              "statement": "Marvin Stone is Senior Vice President, Director of Strategic Initiatives for Stewart Lender Services. He focuses on the digital transformation of the real estate and mortgage transaction across Stewart's full range of services, covering the complete mortgage lifecycle, and on using AI to automate processes.\n\nSince joining Stewart in 2007, Stone has led a wide range of technology, process and compliance initiatives across the direct, agency and centralized title divisions. Before Stewart, he was CIO of a large West Coast title company and held strategic roles with other national title underwriters and mortgage lenders.\n\nStone co-chairs MBA's MISMO Title and Closing Community of Practice and serves on Stewart's AI Advisory Council. He speaks often at industry events and regularly shares technology trends on LinkedIn. As Close and Fund Vice Chair, he wants to help the industry adopt standards that make closing and funding faster, more secure and fully digital."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data & Technology Enablement",
+      "seats": [
+        {
+          "id": "2027-domain__dom-data-technology-enablement__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng7hzpt1mu",
+              "name": "Ralph Amoako-Kesse",
+              "company": "Freddie Mac",
+              "title": "Sr Mgr, Data Analytics",
+              "statement": "At Freddie Mac, Ralph leads work spanning standardized datasets, regulatory reporting, and data controls. He would bring that experience to MOSMO by convening lenders, servicers, and technology providers to identify where inconsistent definitions or data quality checks make it harder to exchange mortgage data. He could help the domain prioritize those shared problems, develop implementation guidance with members, and use their feedback to see where published standards are working and where more guidance is needed."
+            },
+            {
+              "id": "nmx6cb9q4j6vh",
+              "name": "Eric Litwin",
+              "company": "Pennymac",
+              "title": "EVP, Enterprise Data",
+              "statement": "Having led the internal adoption of MISMO standards through the Pennymac Data Model, I have firsthand experience building the exact kind of reliable data foundations this domain oversees. Through my presentations at a MISMO Summit and two MBA Annual events, I’ve actively championed industry-wide standardization and helped peers navigate real-world implementation challenges. I am eager to bring this practitioner’s perspective to the Co-Chair role to help set pragmatic priorities and accelerate standards adoption across the mortgage industry."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-data-technology-enablement__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng4zdf8nei",
+              "name": "Devin Caster",
+              "company": "Scorched Earth Labs",
+              "title": "Co-Founder",
+              "statement": "Devin has played a role in MISMO technology enablement groups for several years, with focus on verything from existing and underutilized technology in the industry, to new and emerging tech. Former Chair of the Blockchain CoP, current Co-Chair of the TIE CoP, and Co-Vice Chair of the AI CoP. He also regularly participated in Emerging Tech, API, Data Governance, and more."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-data-technology-enablement__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng54vh780s",
+              "name": "Shawn Jobe",
+              "company": "Credit Interlink",
+              "title": "Vice President, Software and Product Development",
+              "statement": "Shawn Jobe, Vice President of Software and Product Development for Credit Interlink, Inc. As a technology leader, he brings experience in leading Communities of Practice and serving in governance roles to help prioritize initiatives, connect members with resources, and drive innovation.\n\nWith 30 years of industry experience, he primarily focuses on the development of software solutions and providing strategic guidance for new product initiatives. His current priorities include the responsible use of generative AI and the modernization of technology systems.\n\nThroughout his career, he has helped develop, promote, and educate the industry about electronic data exchange standards. He is an active leader in several industry technology communities, including MISMO and open-source projects. As a member of MISMO, he has chaired the Technology Impact and Enablement and Credit Reporting Communities of Practice and served on the Residential Governance Committee. He is a co-inventor of a platform-agnostic, open-source protocol."
+            },
+            {
+              "id": "nmxj3id0br5t5",
+              "name": "Brian Nihls",
+              "company": "SAP Fioneer",
+              "title": "Head of Mortgage",
+              "statement": "Brian Nihls has spent 25+ years on the practical side of mortgage data and technology, leading platform implementations and conversions for more than 50 organizations of every size and type. Working at the industry's largest technology provider, at major national banks and now at an AI-enabled, cloud-based mortgage servicing platform, he has seen how data moves, and where it breaks, across incumbents, servicers and new entrants. That experience shows him that standards only matter when they work in real implementations, and that is the lens he will bring to this domain. As Head of Mortgage at SAP Fioneer, he is bringing this technology to servicing and understands what it takes for new and established systems to exchange information reliably. Brian will focus on practical, widely adoptable data foundations that reduce friction and cost for every MISMO member, whatever their size or technology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Digital Mortgage",
+      "seats": [
+        {
+          "id": "2027-domain__dom-digital-mortgage__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng7tpldzwb",
+              "name": "Nate Clear",
+              "company": "FirstFunding",
+              "title": "President",
+              "statement": "As President of FirstFunding and with more than 15 years of experience in warehouse lending, I am seeking the opportunity to serve as Co-Chair of MISMO’s Digital Mortgage Business Domain to help advance digital mortgage adoption, standardization and interoperability. I believe greater collaboration among originators, warehouse lenders, custodians, technology providers and investors is essential to removing barriers to adoption. My goal is to bring a practical, collaborative and execution-oriented perspective to developing industry standards that drive operational efficiencies, mitigate risk and deliver meaningful value across the mortgage ecosystem."
+            },
+            {
+              "id": "nmxng6o1qcomt",
+              "name": "Jenna Gonzales",
+              "company": "Veterans United Home Loans",
+              "title": "Associate Director, Capital Markets",
+              "statement": "I’m Jenna Gonzales, Associate Director of Capital Markets at Veterans United Home Loans. I oversee credit policy and work closely with investors and agencies to help more qualified borrowers get into homes while managing risk. I joined VU in 2020 and have more than 15 years of experience across mortgage operations, sales, compliance, and risk management. I enjoy challenging how we’ve always done things and finding better ways forward.\n\nI’m excited about the opportunity to serve as co-chair of the Digital Mortgage Business Domain. VU has been an industry leader in eNotes, and I’m proud to help grow adoption by getting our investor partners on board. Serving on industry panels and sharing what we’ve learned has made me even more passionate about this work. I’d love to bring that experience and energy to helping the industry work through barriers and move digital mortgage adoption forward."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-digital-mortgage__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng5fx0j34i",
+              "name": "Jamaica Delmer",
+              "company": "Docutech",
+              "title": "VP Strategic Operations",
+              "statement": "With more than 20 years of experience across lending, title, and mortgage servicing, Jamaica continues to be a driving force behind operational transformation and innovation in the mortgage industry. Her leadership at First American Docutech has helped strengthen client and investor relationships, improve operational consistency, and advance technology-driven strategies that support scalable growth and exceptional customer experiences.  Jamaica will be an excellent leader of the MISMO digital mortgage business domain."
+            },
+            {
+              "id": "nmxng7njdrqwc",
+              "name": "Harry Gardner",
+              "company": "ICE Mortgage Technology",
+              "title": "Director, Digital Services",
+              "statement": "I would like to nominate Harry Gardner to serve as Chair of the new Digital Mortgage MISMO domain. His industry knowledge is second to none, and he consistently demonstrates the qualities needed to lead a collaborative industry forum.\n\nHe is a reliable and engaged participant who comes prepared, contributes thoughtfully, and actively supports the work of eMortgage CoP and Digital Interoperability. He has earned the respect of his peers through both his expertise and his professionalism.\n\nWhat sets him apart is his ability to take a holistic view of issues facing the industry. He approaches discussions objectively, considers the needs of all stakeholders, and focuses on outcomes that benefit the broader industry rather than any individual organization or interest.\n\nI believe he would provide strong, balanced leadership and help ensure the domain remains productive, inclusive, and focused on its mission."
+            },
+            {
+              "id": "nmxng8fwzxyjv",
+              "name": "Jason Walters",
+              "company": "Snapdocs",
+              "title": "Chief Revenue Officer",
+              "statement": "Jason Walters oversees revenue across the lender and settlement businesses of Snapdocs. He brings two decades of experience across title, settlement, and mortgage technology, including more than five years in revenue leadership at Snapdocs. His work spans digital mortgage adoption from closing through secondary-market delivery, including hybrid closings, remote online notarization, eNotes, and eVaults. He works with lenders, settlement providers, and secondary-market partners to put these technologies into everyday use, reducing manual work and rework, improving collateral quality, and shortening the time from funding to investor delivery.\n\nJason brings a practical perspective on making digital mortgages work across lenders, settlement providers and investors. His experience and expertise will sharpen MISMO’s focus its eMortgage and interoperability work to accelerate the impact of the working groups within this value domain."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-digital-mortgage__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxj3hvlu4j7q",
+              "name": "Brian Pannell",
+              "company": "DocMagic",
+              "title": "Chief eServices Executive",
+              "statement": "I am pleased to nominate Brian D. Pannell for a leadership position within the MISMO Digital Mortgage Domain.\nBrian has more than 34 years of experience in the mortgage technology industry. He brings a unique, grassroots perspective to the e-enablement of closing processes—an essential foundation for achieving a true end-to-end digital eMortgage.\nWithin MISMO, Brian is a proven leader, key contributor, and dedicated eClosing advocate. His active involvement includes serving on the RSGC, Vice Chair for the Digital Interoperability CoP, is a CMSP, and contributes regularly across multiple COPs/DWGs.\nOutside of MISMO, he is a highly recognized, award-winning industry professional and published author on the practical benefits and operational advantages of eMortgages. In his role at DocMagic, he drives innovation at a leading digital technology provider, working to streamline and expand the adoption of eClosings across diverse industries and product lines.\nBrian’s extensive hands-on experience, combined with his cross-industry perspective, will equip the Digital Mortgage Domain with a holistic, forward-looking approach as MISMO shapes the future of digital mortgage standards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Origination",
+      "seats": [
+        {
+          "id": "2027-domain__dom-origination__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxj3jiqtxpqr",
+              "name": "Michelle Pogatchnik",
+              "company": "Fannie Mae",
+              "title": "Senior Associate",
+              "statement": "I have over 20 years of active involvement with MISMO. I have been the Chair of the Origination CoP for over a decade successfully leading the CoP through multiple initiatives, fostering collaboration and driving meaningful progress, and supporting the development and adoption of industry standards. I would love to build on those accomplishments by driving future initiatives, encouraging membership engagement and advance the MISMO standards."
+            },
+            {
+              "id": "nmxgbcjvcjf60",
+              "name": "Christy Soukhamneut",
+              "company": "Stockton Mortgage",
+              "title": "Chief Revenue Officer",
+              "statement": "Few mortgage industry executives bring the breadth and diversity of origination experience that Christy Soukhamneut brings to the table. From owning her own mortgage brokerage to holding executive leadership positions at regional banks, serving as Chief Lending Officer at University Federal Credit Union, and now serving as Chief Revenue Officer at Stockton Mortgage, an Independent Mortgage Banker (IMB), Christy has experienced mortgage banking through virtually every lending channel.\n\nHer experience provides a unique perspective on both the common challenges and the distinct operational realities facing originators across different business models. As a Certified Mortgage Banker (CMB), Christy has demonstrated a commitment to professional excellence and the advancement of our industry. Her ability to connect business strategy, technology, and the practical realities of mortgage production would be particularly valuable in identifying and prioritizing opportunities for standardization. Christy is uniquely positioned to bring diverse stakeholders together, build consensus, and champion the adoption of MISMO standards that reduce friction, lower the cost to originate, and improve the borrower experience."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-origination__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng5irmy0fh",
+              "name": "David Garrett",
+              "company": "DocMagic",
+              "title": "Director of Integration & Technical Services",
+              "statement": "I've worked in mortgage finance since 1997, and much of my career has gone into helping systems and organizations exchange data reliably. Origination involves a wider range of partners than any other stage of the loan: lenders, POS and LOS providers, credit and pricing vendors, compliance teams and investors. Each relies on the data in its own way, but all of it moves forward with the loan and shapes every step that follows. As Vice Chair of both the Origination and eMortgage Communities of Practice, I've seen how much consistent, well-defined data matters to everyone involved. I'm committed to keeping our standards forward-looking, ready for where the industry is heading, and to making sure the work we do in origination delivers value all the way downstream."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-origination__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxgb66x623tb",
+              "name": "Robert Jewett",
+              "company": "NewFed Mortgage",
+              "title": "Chief Operating Officer",
+              "statement": "As a mortgage industry executive with experience across mortgage origination, operations, technology, and strategic innovation, I am passionate about driving meaningful change within our industry. I would welcome the opportunity to help shape the strategic direction of MISMO’s Origination Domain, prioritizing initiatives that address real-world business challenges and drive meaningful industry adoption. I believe that through collaboration, practical innovation, and effective standardization, we can create a more efficient, interconnected, and sustainable mortgage ecosystem."
+            },
+            {
+              "id": "nmxng5n5gpqiy",
+              "name": "Todd White",
+              "company": "Moder (Xpanse)",
+              "title": "Senior Product Analyst",
+              "statement": "Todd White Sr. has over 11 years experience in the mortgage industry.  A recognized MISMO Subject Matter Expert, Todd is deeply engaged in advancing industry standards and best practices.\n\nA military veteran, Todd brings disciplined leadership and a collaborative mindset to his work.  He is highly active within MISMO, currently serving as a Vice-Chair of the Origination Community of Practice (since 2023), an Architecture Workgroup Representative in the API Community of Practice and a Voting Member of the Architecture Workgroup since 2022.  He is also a Voting Member of the Council of Chairs (since 2023), and serves as a member of the Artificial Intelligence (AI) Community of Practice and the Title and Closing Community of Practice.\n\nIn addition, Todd is a Certified MISMO Standards Professional (CMSP) and contributes as a MISMO Membership Contact for Xpanse/Moder.  Outside of his professional commitments, Todd enjoys playing the saxophone, reflecting a passion for both precision and creativity in all pursuits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Risk, Compliance & Governance",
+      "seats": [
+        {
+          "id": "2027-domain__dom-risk-compliance-governance__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng6fnxc6hv",
+              "name": "Ledro Uriegas",
+              "company": "DHI Mortgage",
+              "title": "SVP, Compliance Mgr, Fair Lending Officer",
+              "statement": "I'm seeking the Co-Chair role of the MISMO Risk, Compliance and Governance business domain to further drive alignment of industry data standards with the realities of regulatory risk and day to day operational needs. I aim to make compliance a proactive strength vs. only a downstream checkpoint. I've led Originations and Underwriting operations in my career, and the last decade leading enterprise Compliance at DHI Mortgage. As a servant leader, I would guide the committee toward practical guidance that members can adopt with confidence."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-risk-compliance-governance__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng5q2a1twx",
+              "name": "Anurag Agarwal",
+              "company": "RiskExec",
+              "title": "Founder & President",
+              "statement": "Dr. Anurag Agarwal is the Founder and President of RiskExec, a nationally recognized authority on fair lending and regulatory compliance, and a 2026 Stevie® Lifetime Achievement Award recipient in Financial Technology. With a PhD in Operations Research, Statistics, and Management Science and more than 30 years of experience pioneering compliance technology, Anurag is committed to advancing industry standards, strengthening data-driven risk management and governance, and fostering collaboration across the mortgage industry."
+            },
+            {
+              "id": "nmx7wpu5o6s11",
+              "name": "Bob Niemi",
+              "company": "Weiner Brodsky Kider",
+              "title": "Director, Gov't Affairs",
+              "statement": "When you consider the qualifications for someone to lead MISMO’s Risk, Compliance & Governance Business Domain, having spent 11 years officiating college football might actually be a pretty good place to start. Understanding the rules, interpreting them consistently, exercising sound judgment and communicating decisions to parties who may not always agree are all transferable skills.\n\nBob Niemi has spent decades in housing finance, with responsibilities spanning mortgage origination, sales leadership, training and regulatory oversight. His tenure as Deputy Superintendent of the Ohio Division of Financial Institutions and subsequent service as NMLS Ombudsman afforded him the opportunity to understand the complexities of mortgage regulation from both the industry and regulatory perspectives. Today, as Director of Government Affairs at Weiner Brodsky Kider, Bob advises lenders on a wide range of regulatory and compliance matters.\n\nA Certified Mortgage Banker (CMB), Bob’s commitment to our industry is evident through his leadership within the CMB Society and his reputation as a highly sought-after speaker on regulatory, risk and compliance topics.\n\nAs MISMO continues to expand its role in bringing industry and regulators together to solve common challenges, Bob’s experience, relationships and ability to find common ground make him an exceptionally strong candidate to lead this Business Domain."
+            },
+            {
+              "id": "nmxj3ia8po78u",
+              "name": "Jonathan Pain",
+              "company": "Actualize Consulting",
+              "title": "Senior Management",
+              "statement": "Jonathan specializes in enterprise data management and project management, bringing deep expertise in data governance, risk management, regulatory compliance, data quality, and system security. A dedicated MISMO leader, he chairs the MISMO Data Governance and Management Community of Practice, teaches MISMO bootcamp modules, and developed a MISMO data governance framework—for which he was honored as the 2023 MISMO Standards Champion for his commitment to industry best practices. Across the financial and mortgage sectors, Jonathan has demonstrated leadership at the PCAOB, Ginnie Mae, Freddie Mac, Fannie Mae, and E*TRADE—where he served as a Senior Project Manager in the Credit Risk Department leading servicer risk initiatives, credit risk analytics, and secure data integrations. With Actualize Consulting for almost nine years, Jonathan is a Senior Manager in the Mortgage & Fixed Income practice. He holds a Bachelor of Science in Computer Studies from the University of Glamorgan, Wales, and is a Certified Information Systems Security Professional (CISSP) and Certified MISMO Solution Professional (CMSP)."
+            },
+            {
+              "id": "nmxj3hl7hc43m",
+              "name": "Brian Stucky",
+              "company": "DecisionX",
+              "title": "Founder & CEO",
+              "statement": "I would welcome the opportunity to help lead MISMO’s new Risk, Compliance & Governance Business Domain. Throughout my career, I have focused on translating complex technology, regulatory requirements, and industry challenges into practical standards and governance approaches. As Co-Chair of both the AI and Decision Modeling Communities of Practice, I have seen firsthand the value of collaboration across disciplines. My work with the HERO initiative (formerly ESG), along with my extensive experience in AI Governance, Responsible AI, risk management, and regulatory compliance, provides a strong foundation for this broader leadership role. I believe this new domain presents an important opportunity to connect these efforts, establish meaningful priorities, and deliver standards that help the mortgage industry innovate responsibly, manage risk, and better serve consumers. I would be honored to help guide that work."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-risk-compliance-governance__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng5t02p38x",
+              "name": "Amanda Garcia",
+              "company": "Verus Mortgage Capital",
+              "title": "SVP - Compliance",
+              "statement": "With more than 20 years industry, I bring a practical, risk-based perspective on how compliance and governance work. As a member of the inaugural Non-bank Industry Advisory Council formed by CSBS, I have a close view of state regulatory priorities and a strong commitment to state advocacy. My focus on compliance technology and non-agency lending positions me to help the committee advance data standards that reduce risk, improve transparency, and support innovation beyond the agency space."
+            },
+            {
+              "id": "nmxng5vuvf79o",
+              "name": "Fred Gooch",
+              "company": "Docutech",
+              "title": "VP Sr Operations Counsel",
+              "statement": "I have 22 years of experience as lead legal and regulatory compliance counsel at Docutech (First American) for mortgage document technology solutions. I have a deep understanding of the legal, regulatory, and operational considerations shaping the mortgage industry, along with a practical, collaborative approach to managing risk and supporting clear, accountable processes that strengthen industry standards and trust."
+            },
+            {
+              "id": "nmxj3jb9apdb4",
+              "name": "Melissa Grindel",
+              "company": "ActiveComply",
+              "title": "Head of Compliance and Industry Strategy",
+              "statement": "As Head of Compliance and Industry Strategy at ActiveComply, I spend every day turning lenders' regulatory obligations and risk exposure into practical, technology-driven controls, so the mission of this domain is the work I already do. I'd welcome the chance to help drive this group in setting priorities and championing standards that help the industry adopt new technology responsibly while staying ahead of evolving regulatory expectations."
+            },
+            {
+              "id": "nmxng6ii7fmxe",
+              "name": "Josh Weinberg",
+              "company": "Firstline Compliance",
+              "title": "President",
+              "statement": "Josh Weinberg, CMCP, is the President of Firstline Compliance and served on MISMO’s Board from 2012 to 2017, including as Vice Chairman in 2016 and 2017. He chairs the Mortgage Bankers Association’s Regulatory Compliance Subcommittee, is the incoming Vice Chair of Mortgage Action Alliance, and previously chaired its State Legislative and Regulatory Committee and was a member of RESBOG. Josh also serves on the CSBS Nonbank Industry Advisory Council as well as the NMLS Industry Development Working Group. His firsthand experience leading lender compliance programs at some of the largest lenders, designing compliance technology, and building consensus among regulators, lenders, and technology providers influences his perspectives and his ability to get to yes. His work evangelizing the Mortgage Compliance Dataset (MCD) is another example for how he would lead the domain. He has contributed to the MISMO workgroup, convened industry technology and regulatory leaders to help lenders prepare for adoption, presented on numerous conference panels and webinars, including joining MISMO President Brian Vieaux on MISMO Mic’d Up and Mortgage Law Today to discuss how the dataset could improve state examinations. As MISMO’s Amy Moses put it, “Josh’s passion for MISMO’s Mortgage Compliance Dataset is unparalleled!” Josh would bring that same passion and focus on implementation to the domain’s broader work, setting clear priorities and helping members put standards for compliance, risk management, and responsible AI governance into practice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Secondary Market",
+      "seats": [
+        {
+          "id": "2027-domain__dom-secondary-market__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng7qsax16e",
+              "name": "Ira Selwin",
+              "company": "US Mortgage Corporation",
+              "title": "Vice President of Capital Markets",
+              "statement": "As VP of Capital Markets at US Mortgage Corporation, I have developed strong relationships with industry leaders and fellow capital markets executives, both through my day-to-day responsibilities and my involvement with The Mortgage Collaborative (TMC) and as a panelist on the Chrisman Commentary Capital Markets Wrap. Working closely with post-closing and other departments has given me an appreciation for how decisions made in one area can impact another, which is why I believe collaboration between MISMO’s Business Domains will be important. I have always been a big proponent of simplifying processes and believe that greater standardization can improve efficiency and execution for all parties involved. As Co-Chair, I would welcome the opportunity to share my experience, learn from others and help move these initiatives forward for the betterment of our industry."
+            },
+            {
+              "id": "nmxng6r5gfauy",
+              "name": "Alisha Thurston",
+              "company": "Citizens Bank",
+              "title": "SVP Director Investor Relations",
+              "statement": "I am passionate about bringing people together to challenge the status quo, advance innovation, and create meaningful change across the mortgage industry. As a Capital Markets Director at Citizens, my experience spans secondary markets, investor relationships, product development, and emerging originate-to-distribute strategies. I believe the industry's greatest opportunities come from collaboration, shared standards, and a willingness to think differently. As MISMO Secondary Market Co-Chair, I would welcome the opportunity to help bridge industry perspectives, strengthen engagement, and advance practical solutions that benefit the broader mortgage ecosystem."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-secondary-market__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng6ld8b473",
+              "name": "Amy Creason",
+              "company": "Mortgage Capital Trading (MCT)",
+              "title": "Director, Product Management, Investor Solutions",
+              "statement": "I am a 30-year mortgage capital markets professional whose career spans pricing, risk management, whole loan trading, securitization, investor relations, and consulting. Starting out on a trading desk out of college, I have built deep industry expertise and networks while developing a passion for business development, strategic relationships, and client solutions. I am a graduate of the MBA Future Leaders program and a Certified Mortgage Banker (CMB). I am a co-founder of CapitalW Collective, a non-profit initiative dedicated to educating, elevating, and empowering women and their allies in mortgage capital markets. In partnership between MBA Education and CapitalW Collective, I have authored and delivered the 2026 inaugural session of the MBA's School of Capital Markets educational program. Recently, I have proudly joined Mortgage Capital Trading (MCT) in a permanent position after a year of contract consulting with the organization."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-secondary-market__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxj3htw9tjcl",
+              "name": "Stefani Dayton",
+              "company": "Snapdocs",
+              "title": "PRINCIPLE DIGITAL COLLATERAL & ENOTE",
+              "statement": "With three decades of experience spanning the mortgage banking ecosystem, I bring a unique blend of operations, policy development and secondary market loan delivery expertise that strengthens coordination across teams to fund, sell and service mortgage loans. My diverse background includes product development, closing, funding and post-closing operations including loan delivery within retail, warehouse and correspondent lending.  I understand how to bridge gaps between business strategy, technology, and execution to advance industry initiatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Servicing",
+      "seats": [
+        {
+          "id": "2027-domain__dom-servicing__0",
+          "position": "Co-Chair (Lender, Servicer or Investor)",
+          "count": 1,
+          "nominees": []
+        },
+        {
+          "id": "2027-domain__dom-servicing__2",
+          "position": "Co-Chair (Industry)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng72eu8oyn",
+              "name": "Thomas Sitzler",
+              "company": "Independent Consultant",
+              "title": "Consultant",
+              "statement": "Tom is an active MISMO member for over 25 years who has been co-chair of the MISMO Servicing CoP for the past 2 years.  He was instrumental in developing the MISMO Loan Boarding Dataset in the MISMO Servicing Transfers Development Workgroup and the Redesigned Uniform Loan Application and AUS Specifications as part of the Originations CoP.  He has over 35 years of mortgage experience in all aspects of Single Family loan origination, underwriting, servicing, and Multifamily underwriting, servicing, asset management.  He is a CMSP and plays an active role in multiple MISMO workgroups."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-servicing__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng7kob58om",
+              "name": "John Emans",
+              "company": "Freddie Mac",
+              "title": "Mortgage Servicing Policy Lead",
+              "statement": "As Freddie Mac's Mortgage Servicing Policy Lead, John represents Freddie Mac in aligning its servicing data with MISMO standards and expanding these standards to address additional needs. Drawing on Freddie Mac's ongoing servicing technology modernization, John could bring servicers, investors, and technology providers together to share lessons and identify gaps in applying standards across systems. Their feedback could help MISMO prioritize updates, clarify implementation guidance, and track adoption so members can exchange servicing data more consistently."
+            },
+            {
+              "id": "nmxng6u3zvkyk",
+              "name": "Janet Newton",
+              "company": "First American",
+              "title": "SVP Operations",
+              "statement": "With more than 25 years of  industry experience, Janet continues to demonstrate exceptional leadership through her commitment to operational excellence, innovation, and delivering meaningful results for lenders nationwide. Janet's dedication to driving positive change, fostering collaboration, and making a lasting impact on our organization and the mortgage industry makes her an ideal candidate to serve as Vice Chair of the MISMO Servicing business domain.  Janet has been a long-time MISMO advocate and participant."
+            },
+            {
+              "id": "nmxng6zd9ywv8",
+              "name": "Chad Parish",
+              "company": "Citizens Bank",
+              "title": "HM Serv Solutions Lead",
+              "statement": "I am interested in serving as Vice Chair to leverage my extensive mortgage servicing and default administration experience to help advance industry standards and best practices. As a CMB, AMP and AMSP designee, I am committed to fostering collaboration, sharing industry knowledge, and supporting initiatives that strengthen and modernize mortgage servicing."
+            },
+            {
+              "id": "nmx6bykhl0ts3",
+              "name": "Leslie Peeler",
+              "company": "ICE",
+              "title": "Chief Product Officer, Mortgage Servicing Technology",
+              "statement": "One of MISMO’s highest priorities is accelerating the adoption of standards across the mortgage servicing ecosystem. Achieving this objective will require leadership from individuals who understand both the operational complexities of servicing and the technology that powers it. This is precisely where Leslie Peeler can have a significant impact.\n\nHaving recently served on the MISMO Board of Directors, Leslie brings firsthand knowledge of our strategic priorities and the importance of industry collaboration. During her more than two years as Executive Vice President and Chief Operating Officer at Cenlar, one of the industry’s leading mortgage subservicers, Leslie was directly responsible for advancing servicing operations, automation, and digital transformation. Today, as Chief Product Officer at ICE Mortgage Technology, she oversees servicing product development, including the MSP loan servicing platform.\n\nWhat makes Leslie particularly compelling is her ability to influence both the development of meaningful servicing standards and their implementation at scale. With adoption serving as a critical measure of MISMO’s success, there are very few executives better positioned to help lead the Servicing Business Domain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Third Party Services",
+      "seats": [
+        {
+          "id": "2027-domain__dom-third-party-services__0",
+          "position": "Co-Chair (Mortgage Insurance)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng7wjib3cn",
+              "name": "Richard Weller",
+              "company": "Enact MI",
+              "title": "Senior Customer Technology Manager",
+              "statement": "I have been involved in the banking industry for nearly 35 years, with 30 years in the mortgage industry, the last 20 of which have been working for mortgage insurance. During my time in the mortgage industry, I have managed loan boarding, servicing and secondary marketing functions. I have also managed the implementation of multiple LOS, servicing platforms, etc. during this time. I first got involved with MISMO nearly 10 years ago, but due to role changes stepped away for a number of years. As my role shifted again, I have become more involved the past few years, working closely with the MI Community of Practice and attending COP meetings for Credit Reporting, Property and Valuation Services, Artificial Intelligence, HERO and others. I am a an advocate for MISMO within my organization and have been trying to get others involved beyond the MI COP. Because of Mortgage Insurance’s impact on both the front end of the origination process, as well as its role in servicing, I believe it is important for MI to be represented within the leadership of the Third Party Services Domain."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-third-party-services__2",
+          "position": "Co-Chair (Credit Services)",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxj3i2mvlf7y",
+              "name": "Katy Howell",
+              "company": "Xactus",
+              "title": "VP, Product",
+              "statement": "Katy Howell serves as VP of Product at Xactus, bringing extensive experience in mortgage technology, credit reporting, verification services, and industry integrations. She offers a practical perspective on how industry standards impact both service providers and lenders, with a focus on interoperability, innovation, and developing solutions that benefit the broader mortgage industry."
+            }
+          ]
+        },
+        {
+          "id": "2027-domain__dom-third-party-services__1",
+          "position": "Vice Chair",
+          "count": 1,
+          "nominees": [
+            {
+              "id": "nmxng87vq6h5v",
+              "name": "Darlene Swain",
+              "company": "Vision VMC",
+              "title": "SVP, Product Strategy and Data Acquisition",
+              "statement": "Recognized as a 2026 Women in Technology Award recipient, I bring over 25 years of experience advancing innovation in mortgage data, technology, and analytics, with a foundation rooted in my early career as a real estate appraiser. My hands-on valuation expertise, combined with extensive experience developing and scaling automated valuation and property data solutions, provides a unique perspective on translating industry standards into practical, market-ready products. As an Associate MISMO Standards Professional (AMSP), MISMO Senior Advisor, and Co-Chair of the Property and Valuation Services Community of Practice, I bring together technical expertise, industry leadership, and business strategy to help drive innovation, collaboration, and broader adoption of standards across the mortgage ecosystem."
+            },
+            {
+              "id": "nmxng7zkndp8g",
+              "name": "Chris Williams",
+              "company": "AIMSdashboard",
+              "title": "Founder/President",
+              "statement": "Happy to play any role to help move MISMO standards into interdisciplinary adoption. The enormous work put into creating the current MISMO assets primes Mortgage to catalyze the global AI transformation forces - encroaching into every industry and discipline - to create greater efficiency in the mortgage ecosystem. Happy to be a warm body in any role, including an \"active MISMite\"!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closesAt": "2026-12-18T22:00:00.000Z",
+  "closesLabel": "Friday, December 18 at 5 p.m. Eastern"
+}
